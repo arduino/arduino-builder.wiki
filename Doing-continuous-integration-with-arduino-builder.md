@@ -6,9 +6,9 @@ Suppose you're developing library "My_Beautiful_Library", located at `~/mylibs/M
 
 ```bash
 cd PATH_TO_ARDUINO_IDE
-for example in `find ~/mylibs/My_Beautiful_Library/examples/ -name '*.ino'`
+for sketch in `find ~/mylibs/My_Beautiful_Library/examples/ -name '*.ino'`
 do
-  ./arduino-builder -hardware ./hardware -tools ./hardware/tools/avr -tools ./tools-builder -libraries ./libraries -libraries ~/mylibs/ -fqbn arduino:avr:uno $s
+  ./arduino-builder -hardware ./hardware -tools ./hardware/tools/avr -tools ./tools-builder -libraries ./libraries -libraries ~/mylibs/ -fqbn arduino:avr:uno $sketch
 done
 ```
 
