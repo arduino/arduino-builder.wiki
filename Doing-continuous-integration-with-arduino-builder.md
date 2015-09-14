@@ -12,4 +12,4 @@ do
 done
 ```
 
-This short script will compile for the Arduino UNO every example found under ~/mylibs/My_Beautiful_Library/examples/
+This short script will compile for the Arduino UNO every example found under `~/mylibs/My_Beautiful_Library/examples/`.
